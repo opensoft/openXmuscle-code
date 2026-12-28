@@ -10,3 +10,6 @@ venv/
 *.swp
 .idea/
 .vscode/
+
+build/
+dist/

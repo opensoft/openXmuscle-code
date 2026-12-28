@@ -1,0 +1,6 @@
+openXmuscle uses the offline worker examples in opensoft/openXfactory
+at 007943cce3ee78a29c6ab28a61caaa3fca00ce2a under the Apache License,
+Version 2.0. See LICENSE and provenance.json. The interpreter is limited
+to worker decisions. The provider is adapted for in-memory simulation
+without its transport and thread lifecycle. The worker table and vectors
+retain the original bytes. The reference retains policy ownership.
