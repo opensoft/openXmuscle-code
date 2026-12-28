@@ -1,0 +1,37 @@
+{
+  "repository": "opensoft/openXfactory",
+  "commit": "007943cce3ee78a29c6ab28a61caaa3fca00ce2a",
+  "license": "Apache-2.0",
+  "files": [
+    {
+      "source": "LICENSE",
+      "sha256": "63fdba9c0f49d9b5dd1705c412ab68a03da66856d53707c03459df8ee37f242b",
+      "destination": "LICENSE",
+      "adapted": false
+    },
+    {
+      "source": "scripts/headless_profile/evaluate.py",
+      "sha256": "8c5899979c187f600cf45cd8b139d82681b0f5a0d4ac6ce2705a76c3758709d4",
+      "destination": "src/openxmuscle/evaluate.py",
+      "adapted": true
+    },
+    {
+      "source": "scripts/headless_profile/provider_double.py",
+      "sha256": "dd0bddfc0f2590216df40e455ebddd5d315145ac0ff1247999042572a87b7e1d",
+      "destination": "src/openxmuscle/provider_double.py",
+      "adapted": true
+    },
+    {
+      "source": "scripts/headless_profile/data/worker.json",
+      "sha256": "add89392cba7d59326e868578087d76a291414a9506b52478dd475b7a6e4aa0a",
+      "destination": "src/openxmuscle/data/worker.json",
+      "adapted": false
+    },
+    {
+      "source": "scripts/headless_profile/data/worker-vectors.json",
+      "sha256": "614bea6b5eefb7dd6590cfefa53c53b13d3de084aa6c284ea6350d3da68db646",
+      "destination": "src/openxmuscle/data/worker-vectors.json",
+      "adapted": false
+    }
+  ]
+}
